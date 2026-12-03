@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+﻿import { createFileRoute } from "@tanstack/react-router";
 import { AreaPageShell } from "@/components/site/AreaPageShell";
 import { business, serviceAreas } from "@/data/business";
 import { detailedServiceAreas } from "@/data/serviceAreasData";
@@ -11,7 +11,7 @@ const detail = detailedServiceAreas[SLUG];
 export const Route = createFileRoute("/plumber-zephyr-tx")({
   head: () => {
     const title = `Plumber in ${area.name} | M. Webb Plumbing Co.`;
-    const desc = `${area.name} residential & emergency plumbing from M. Webb Plumbing. 35+ years experience, ${detail ? detail.responseTime.toLowerCase() : "fast local dispatch"}. Call (877) 809-2327.`;
+    const desc = `${area.name} residential & emergency plumbing from M. Webb Plumbing. 35+ years experience, ${detail ? detail.responseTime.toLowerCase() : "fast local dispatch"}. Call (325) 641-2662.`;
     const keywords = detail ? detail.seoKeywords.join(", ") : `plumber ${area.name}, emergency plumber ${area.name}`;
 
     return {

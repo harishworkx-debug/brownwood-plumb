@@ -1,4 +1,4 @@
-# 🚀 SEO & Lead Generation Optimization Guide
+﻿# 🚀 SEO & Lead Generation Optimization Guide
 
 ## Overview
 This website has been optimized for **local search ranking** and **lead generation** for M. Webb Plumbing Co. The focus is on making the site rank at the top for local plumbing searches in Brownwood, TX and nearby areas.
@@ -99,7 +99,7 @@ Updated pages with local keywords:
 ## 📱 Lead Generation Features
 
 ### 1. **Multiple Contact Methods**
-- **Phone**: (877) 809-2327 (clickable everywhere)
+- **Phone**: (325) 641-2662 (clickable everywhere)
 - **Form**: Online free estimate form
 - **Email**: webbplumbing@verizon.net
 - **Map**: Embedded Google Map on contact page
