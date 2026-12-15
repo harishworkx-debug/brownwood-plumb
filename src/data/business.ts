@@ -1,4 +1,4 @@
-﻿export const business = {
+export const business = {
   name: "M. Webb Plumbing Co. LLC",
   shortName: "M. Webb Plumbing",
   owner: "Mike Webb",
@@ -8,8 +8,8 @@
   city: "Brownwood",
   state: "TX",
   zip: "76801",
-  phone: "(325) 641-2662",
-  phoneRaw: "+13256412662",
+  phone: "(325) 225-2527",
+  phoneRaw: "+13252252527",
   email: "webbplumbing@verizon.net",
   website: "www.mwebbplumbingco.com",
   hours: "Mon–Fri 8:00 AM – 5:00 PM · 24-Hour Emergency On-Call",
@@ -113,7 +113,7 @@ export const testimonials = [
 export const faqs = [
   {
     question: "Do you offer 24-hour emergency plumbing in Brownwood, TX?",
-    answer: "Yes. We provide 24-hour emergency plumbing services for burst pipes, major leaks, overflowing fixtures and other urgent issues across Brownwood, Early, Bangs, Lake Brownwood, Zephyr and all of Brown County, TX. Call (325) 641-2662 anytime.",
+    answer: "Yes. We provide 24-hour emergency plumbing services for burst pipes, major leaks, overflowing fixtures and other urgent issues across Brownwood, Early, Bangs, Lake Brownwood, Zephyr and all of Brown County, TX. Call (325) 225-2527 anytime.",
     category: "Emergency",
   },
   {
@@ -148,12 +148,12 @@ export const faqs = [
   },
   {
     question: "How much does a plumbing repair cost?",
-    answer: "Pricing depends on the type of plumbing problem, materials, accessibility, and work required. We give honest, upfront estimates before any work begins — no surprises. Call (325) 641-2662 to request an assessment.",
+    answer: "Pricing depends on the type of plumbing problem, materials, accessibility, and work required. We give honest, upfront estimates before any work begins — no surprises. Call (325) 225-2527 to request an assessment.",
     category: "Pricing",
   },
   {
     question: "What areas do you serve?",
-    answer: "We proudly serve Brownwood, Early, Bangs, Lake Brownwood, Zephyr, Blanket, May, Brookesmith, Comanche, Coleman, and surrounding communities. If you're unsure if we are available in your area, give us a call at (325) 641-2662.",
+    answer: "We proudly serve Brownwood, Early, Bangs, Lake Brownwood, Zephyr, Blanket, May, Brookesmith, Comanche, Coleman, and surrounding communities. If you're unsure if we are available in your area, give us a call at (325) 225-2527.",
     category: "Service Areas",
   },
   {

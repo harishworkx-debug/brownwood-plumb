@@ -1,4 +1,4 @@
-﻿# 📋 IMMEDIATE ACTION PLAN - DO THIS RIGHT NOW!
+# 📋 IMMEDIATE ACTION PLAN - DO THIS RIGHT NOW!
 
 ## TODAY (Get Started)
 
@@ -21,7 +21,7 @@
 4. Fill in complete information:
    - ✓ Business name: M. Webb Plumbing Co. LLC
    - ✓ Address: 2214 Ave C, Brownwood, TX 76801
-   - ✓ Phone: (325) 641-2662
+   - ✓ Phone: (325) 225-2527
    - ✓ Website: https://mwebbplumbingco.com
    - ✓ Service Areas: Add all 5 locations
    - ✓ Hours: Mon-Fri 8am-5pm, 24/7 Emergency
@@ -181,7 +181,7 @@
 
 **Make this clickable everywhere!**
 ```
-(325) 641-2662
+(325) 225-2527
 
 Mobile: Should open phone dialer when clicked
 Desktop: Should show phone option
