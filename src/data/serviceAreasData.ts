@@ -39,7 +39,7 @@ export const detailedServiceAreas: Record<string, LocalAreaDetail> = {
     distanceFromHQ: "Hometown headquarters (2214 Ave C)",
     responseTime: "Immediate local dispatch · 15–25 min average response",
     highwayAccess: "US-377, US-84, TX-279, and Hwy 67 hub",
-    intro: "M. Webb Plumbing Co. has been Brownwood's trusted hometown plumber since 1990. Operating right here on Avenue C, Mike Webb and our licensed team have repaired, replaced, and maintained plumbing systems for thousands of local homeowners for over 35 years.",
+    intro: "M. Webb Plumbing Co. has been Brownwood's trusted hometown plumber since 2007. Operating right here on Avenue C, Mike Webb and our licensed team have repaired, replaced, and maintained plumbing systems for thousands of local homeowners for nearly 20 years.",
     localCharacteristics: {
       heading: "Brownwood's Housing Stock, Clay Soils & Water Hardness",
       description: "From historic mid-century homes near Coggin Park and Howard Payne University to newer residential subdivisions toward Early, Brownwood properties have distinct plumbing demands. Central Texas expansive clay soils cause substantial foundation settling through dry summers and heavy rains, which puts intense shear stress on under-slab copper and cast iron pipes.",
@@ -373,7 +373,7 @@ export const detailedServiceAreas: Record<string, LocalAreaDetail> = {
     distanceFromHQ: "14 miles northeast via US-67 N (approx. 15–18 minutes)",
     responseTime: "Prompt rural service · 24-hour emergency on-call",
     highwayAccess: "US-67 N and FM 3101",
-    intro: "M. Webb Plumbing Co. proudly serves Blanket, TX with honest, dependable plumbing services. Whether it's a family home in town near Blanket ISD or a homestead out on the county roads, we bring 35+ years of hands-on experience to every job.",
+    intro: "M. Webb Plumbing Co. proudly serves Blanket, TX with honest, dependable plumbing services. Whether it's a family home in town near Blanket ISD or a homestead out on the county roads, we bring 19+ years of hands-on experience to every job.",
     localCharacteristics: {
       heading: "Pier-and-Beam Foundations & Rural Freeze Protection in Blanket",
       description: "Blanket features classic Texas architecture, including numerous historic pier-and-beam homes. Plumbing beneath crawlspaces requires specialized access, regular inspections for hanging pipe sag, and heavy insulation against biting winter crosswinds. Rural acreage around Blanket also relies heavily on frost-proof yard hydrants for livestock and gardens.",
@@ -439,7 +439,7 @@ export const detailedServiceAreas: Record<string, LocalAreaDetail> = {
     distanceFromHQ: "20 miles north via US-183 N (approx. 20–25 minutes)",
     responseTime: "Comprehensive coverage · Same-day appointments available",
     highwayAccess: "US-183 N and FM 2273",
-    intro: "Serving the northern Brown County community of May, TX, M. Webb Plumbing Co. brings over 35 years of licensed master plumbing experience to farm homes, rural properties, and local residences. When you need a reliable plumber who shows up prepared, call Mike Webb.",
+    intro: "Serving the northern Brown County community of May, TX, M. Webb Plumbing Co. brings nearly 20 years of licensed master plumbing experience to farm homes, rural properties, and local residences. When you need a reliable plumber who shows up prepared, call Mike Webb.",
     localCharacteristics: {
       heading: "Northern Brown County: Rural Lines, Wells & Water Heaters in May",
       description: "May's geography encompasses rural acreage, ranches, and small-town residential homes along US-183. Long private service lines from rural water meters and deep water wells are common, both susceptible to pressure loss and subterranean leaks in rocky soils. Propane water heaters and gas line hookups are also widespread throughout the area.",
@@ -637,7 +637,7 @@ export const detailedServiceAreas: Record<string, LocalAreaDetail> = {
     distanceFromHQ: "28 miles west via US-84 W (approx. 28–32 minutes)",
     responseTime: "Active Coleman service route · 24/7 emergency callout",
     highwayAccess: "US-84 W, US-283, and TX-206",
-    intro: "Serving Coleman County from our nearby headquarters, M. Webb Plumbing Co. brings over 35 years of authentic plumbing expertise to Coleman, TX. We treat Coleman homeowners with the same integrity, prompt scheduling, and upfront pricing that built our reputation in Brownwood.",
+    intro: "Serving Coleman County from our nearby headquarters, M. Webb Plumbing Co. brings nearly 20 years of authentic plumbing expertise to Coleman, TX. We treat Coleman homeowners with the same integrity, prompt scheduling, and upfront pricing that built our reputation in Brownwood.",
     localCharacteristics: {
       heading: "Coleman's Historic Properties, Shifting Soils & Pipe Replacement",
       description: "Coleman is famous for its classic stone homes and early-20th-century neighborhoods. These historic residences frequently feature outdated galvanized water lines, unvented plumbing, and deteriorating cast iron or clay drain pipes. Furthermore, Coleman County's highly reactive black clay soils place immense seasonal pressure on under-slab pipes and foundation connections.",
@@ -769,7 +769,7 @@ export const detailedServiceAreas: Record<string, LocalAreaDetail> = {
     distanceFromHQ: "30 miles north via US-183 N & TX-36 (approx. 30–35 minutes)",
     responseTime: "Full Eastland County coverage · 24-hour emergency on-call",
     highwayAccess: "TX-36 and US-183 N",
-    intro: "M. Webb Plumbing Co. extends its service territory north into Eastland County to support the homeowners and agricultural community of Rising Star, TX. We provide the same master-level craftsmanship and fair, honest pricing we've delivered across the region since 1990.",
+    intro: "M. Webb Plumbing Co. extends its service territory north into Eastland County to support the homeowners and agricultural community of Rising Star, TX. We provide the same master-level craftsmanship and fair, honest pricing we've delivered across the region since 2007.",
     localCharacteristics: {
       heading: "Winter Freeze Vulnerabilities & Rural Systems in Rising Star",
       description: "Sitting at the northern edge of our service territory, Rising Star experiences severe winter cold fronts that cause repeated freeze breaks in exterior spigots, crawlspaces, and unheated outbuildings. Many properties also operate on private septic tanks and well water supplies with high mineral sediment.",

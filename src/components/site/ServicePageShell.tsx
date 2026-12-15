@@ -123,7 +123,7 @@ export function ServicePageShell({
               <h3 className="font-display text-lg font-bold">Why customers choose M. Webb</h3>
               <ul className="mt-4 space-y-3 text-sm text-foreground/80">
                 {[
-                  "35+ years of plumbing experience",
+                  "19+ years of plumbing experience",
                   "Locally owned and operated in Brownwood",
                   "Honest, upfront pricing",
                   "24-hour emergency availability",

@@ -30,9 +30,9 @@ export const Route = createFileRoute("/residential-plumbing-brownwood-tx")({
   head: () => ({
     meta: [
       { title: "Residential Plumbing Services in Brownwood, TX | M. Webb Plumbing" },
-      { name: "description", content: "Complete home plumbing repairs, installations, maintenance, and replacements in Brownwood, TX. 35+ years of trusted local service. Upfront pricing." },
+      { name: "description", content: "Complete home plumbing repairs, installations, maintenance, and replacements in Brownwood, TX. 19+ years of trusted local service. Upfront pricing." },
       { property: "og:title", content: "Residential Plumbing Services in Brownwood, TX | M. Webb Plumbing" },
-      { property: "og:description", content: "Complete home plumbing repairs, installations, maintenance, and replacements in Brownwood, TX. 35+ years of trusted local service. Upfront pricing." },
+      { property: "og:description", content: "Complete home plumbing repairs, installations, maintenance, and replacements in Brownwood, TX. 19+ years of trusted local service. Upfront pricing." },
       { property: "og:url", content: `${BASE_URL}/residential-plumbing-brownwood-tx` },
     ],
     links: [{ rel: "canonical", href: `${BASE_URL}/residential-plumbing-brownwood-tx` }],

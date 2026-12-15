@@ -40,7 +40,7 @@ export function Header() {
           </span>
           <div className="leading-tight">
             <div className="font-display text-base font-bold tracking-tight text-foreground">M. Webb Plumbing</div>
-            <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Brownwood, TX · 35+ Yrs</div>
+            <div className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">Brownwood, TX · 19+ Yrs</div>
           </div>
         </Link>
 

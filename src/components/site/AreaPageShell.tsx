@@ -35,7 +35,7 @@ export function AreaPageShell({
 }) {
   const detail = detailedServiceAreas[area.slug];
 
-  const introText = detail?.intro || content?.intro || `Professional residential plumbing services in ${area.name} from M. Webb Plumbing Co. 35+ years of trusted local service.`;
+  const introText = detail?.intro || content?.intro || `Professional residential plumbing services in ${area.name} from M. Webb Plumbing Co. 19+ years of trusted local service.`;
   const longText = content?.long || `Serving ${area.name} with reliable residential and emergency plumbing services. Locally owned and operated in Brown County.`;
 
   return (

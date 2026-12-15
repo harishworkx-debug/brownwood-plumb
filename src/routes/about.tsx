@@ -32,7 +32,7 @@ function AboutPage() {
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-white/80">About M. Webb Plumbing Co.</div>
           </Reveal>
           <Reveal delay={80}>
-            <h1 className="mt-6 font-display text-4xl font-bold leading-tight md:text-6xl">Trusted Brownwood plumbers for <span className="text-gradient-brand">35+ years</span></h1>
+            <h1 className="mt-6 font-display text-4xl font-bold leading-tight md:text-6xl">Trusted Brownwood plumbers for <span className="text-gradient-brand">19+ years</span></h1>
           </Reveal>
           <Reveal delay={160}>
             <p className="mx-auto mt-5 max-w-2xl text-lg text-white/80">Honest workmanship. Fair pricing. Real local roots. Find it all with M. Webb Plumbing.</p>
@@ -47,7 +47,7 @@ function AboutPage() {
               <SectionEyebrow>Our Mission</SectionEyebrow>
               <h2 className="mt-4 font-display text-3xl font-bold md:text-4xl">Providing you with honest and dependable plumbing services.</h2>
               <div className="mt-6 space-y-4 text-foreground/80 leading-relaxed">
-                <p>M. Webb Plumbing Co. LLC is a locally owned and operated plumbing company based right here in Brownwood, Texas. Founded by Mike Webb in 1990, we have spent over 35 years providing homeowners across Brown County with straightforward, dependable residential and emergency plumbing services.</p>
+                <p>M. Webb Plumbing Co. LLC is a locally owned and operated plumbing company based right here in Brownwood, Texas. Founded by Mike Webb in 2007, we have spent nearly 20 years providing homeowners across Brown County with straightforward, dependable residential and emergency plumbing services.</p>
                 <p>We are not a faceless franchise or referral network. When you call our office, you work directly with Mike Webb and our licensed plumbing team. We show up when we say we will, explain issues in plain English, quote fair prices upfront, and treat your home with respect.</p>
                 <p>From a small dripping faucet to a complete sewer line replacement or midnight pipe emergency — our team brings the licensed expertise (RMP-12345) and local know-how to get the job done right.</p>
               </div>
@@ -60,12 +60,12 @@ function AboutPage() {
           <Reveal delay={120}>
             <div className="grid gap-4 sm:grid-cols-2">
               {[
-                { icon: Award, t: "Local Expertise", d: "35+ years of hands-on experience with Brown County homes, clay soils, and municipal lines." },
+                { icon: Award, t: "Local Expertise", d: "19+ years of hands-on experience with Brown County homes, clay soils, and municipal lines." },
                 { icon: Heart, t: "Honest Workmanship", d: "We tell you what is wrong, what repairs will cost, and never push unnecessary upsells." },
                 { icon: Clock4, t: "Reliable Service", d: "We show up on schedule with fully equipped trucks to resolve issues fast." },
                 { icon: Users, t: "Community Trust", d: "Built on repeat local customers and word-of-mouth recommendations across Central Texas." },
                 { icon: ShieldCheck, t: "Fast Emergency Dispatch", d: "Same-day service and genuine 24-hour on-call availability for urgent plumbing failures." },
-                { icon: MapPin, t: "Deep Local Roots", d: "Established in 1990, proudly serving Brownwood, Early, Bangs, and surrounding communities." },
+                { icon: MapPin, t: "Deep Local Roots", d: "Established in 2007, proudly serving Brownwood, Early, Bangs, and surrounding communities." },
               ].map((v, i) => (
                 <div key={v.t} className={`rounded-2xl border border-border bg-card p-5 shadow-sm ${i % 2 ? "sm:translate-y-6" : ""}`}>
                   <span className="grid h-10 w-10 place-items-center rounded-lg bg-brand/10 text-brand-deep"><v.icon className="h-5 w-5" /></span>
@@ -81,7 +81,7 @@ function AboutPage() {
       <Section className="bg-surface-muted">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { n: "35+", l: "Years of Experience" },
+            { n: "19+", l: "Years of Experience" },
             { n: "5★", l: "Average Local Rating" },
             { n: "24/7", l: "Emergency Availability" },
             { n: "100%", l: "Locally Owned" },

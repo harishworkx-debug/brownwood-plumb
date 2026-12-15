@@ -14,7 +14,7 @@ export const Route = createFileRoute("/service-areas")({
       { name: "description", content: "M. Webb Plumbing serves Brownwood, Early, Bangs, Lake Brownwood, Zephyr, Blanket, May, Brookesmith, Comanche, Coleman and surrounding Central Texas communities. 24-hour emergency plumbing. Call (325) 225-2527." },
       { name: "keywords", content: "plumber brown county tx, plumbing service areas, brownwood plumber, early tx plumber, bangs plumber, lake brownwood plumbing, zephyr tx plumber" },
       { property: "og:title", content: "Service Areas | Brown County & Central Texas Plumber | M. Webb Plumbing" },
-      { property: "og:description", content: "M. Webb Plumbing proudly serves Brown County and Central Texas communities with reliable plumbing services. 35+ years experience." },
+      { property: "og:description", content: "M. Webb Plumbing proudly serves Brown County and Central Texas communities with reliable plumbing services. 19+ years experience." },
       { property: "og:url", content: `${BASE_URL}/service-areas` },
     ],
     links: [{ rel: "canonical", href: `${BASE_URL}/service-areas` }],
@@ -39,7 +39,7 @@ function Page() {
             <h1 className="mt-6 font-display text-4xl font-bold leading-tight md:text-6xl">Local plumber across <span className="text-gradient-brand">Brown County, TX</span></h1>
           </Reveal>
           <Reveal delay={160}>
-            <p className="mx-auto mt-5 max-w-2xl text-lg text-white/80">Proudly serving Brownwood, surrounding communities, and Central Texas with full-service plumbing for over 35 years.</p>
+            <p className="mx-auto mt-5 max-w-2xl text-lg text-white/80">Proudly serving Brownwood, surrounding communities, and Central Texas with full-service plumbing for nearly 20 years.</p>
           </Reveal>
         </div>
       </section>

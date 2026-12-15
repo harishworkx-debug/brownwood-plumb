@@ -93,8 +93,8 @@ export const localBusinessSchema = {
   ],
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "5.0",
-    reviewCount: "50",
+    ratingValue: "4.3",
+    reviewCount: "4",
     bestRating: "5",
     worstRating: "1",
   },
@@ -212,8 +212,8 @@ export function reviewSchema(reviews: { name: string; rating: number; text: stri
     name: business.name,
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: "5.0",
-      reviewCount: String(reviews.length),
+      ratingValue: "4.3",
+      reviewCount: "4",
       bestRating: "5",
       worstRating: "1",
     },

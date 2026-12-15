@@ -13,10 +13,10 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { name: "description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 1990." },
+      { name: "description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 2007." },
       { name: "keywords", content: "plumber Brownwood TX, local plumber Brownwood, residential plumbing Brownwood, emergency plumbing Brownwood" },
       { property: "og:title", content: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { property: "og:description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 1990." },
+      { property: "og:description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 2007." },
       { property: "og:url", content: "/" },
     ],
     links: [
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
 });
 
 const trustBadges = [
-  { icon: Award, label: "35+ Years Experience" },
+  { icon: Award, label: "19+ Years Experience" },
   { icon: ShieldCheck, label: "Licensed Professionals" },
   { icon: Clock4, label: "24/7 Emergency Service" },
   { icon: Wrench, label: "Residential Services" },
@@ -57,7 +57,7 @@ function Index() {
             </Reveal>
             <Reveal delay={160}>
               <p className="mt-6 max-w-xl text-lg text-white/80 md:text-xl">
-                Professional residential plumbing services backed by honest workmanship, fast response, and real local expertise since 1990.
+                Professional residential plumbing services backed by honest workmanship, fast response, and real local expertise since 2007.
               </p>
             </Reveal>
             <Reveal delay={240}>
@@ -110,14 +110,14 @@ function Index() {
                 Honest workmanship, fast response, and decades of local know-how.
               </h2>
               <p className="mt-5 text-foreground/75">
-                M. Webb Plumbing Co. has been a trusted service provider in Brownwood, Texas since 1990. We are dedicated to doing the job right the first time — at a fair price, with respect for your home.
+                M. Webb Plumbing Co. has been a trusted service provider in Brownwood, Texas since 2007. We are dedicated to doing the job right the first time — at a fair price, with respect for your home.
               </p>
               <p className="mt-4 text-foreground/75">
                 From a leaky faucet to a full plumbing system replacement, our professionals provide straightforward advice, clean workmanship, and reliable follow-through.
               </p>
               <div className="mt-6 grid grid-cols-3 gap-4">
                 {[
-                  { n: "35+", l: "Years Experience" },
+                  { n: "19+", l: "Years Experience" },
                   { n: "24/7", l: "Emergency Service" },
                   { n: "5★", l: "Local Reputation" },
                 ].map((s) => (
@@ -145,7 +145,7 @@ function Index() {
                   { icon: ShieldCheck, t: "Licensed & Insured", d: "Fully licensed plumbers serving Brown County, TX." },
                   { icon: Clock4, t: "Fast Response", d: "Same-day appointments and 24-hour emergency calls." },
                   { icon: Award, t: "Quality Workmanship", d: "Done right the first time by experienced professionals." },
-                  { icon: MapPin, t: "Locally Trusted", d: "Reliable plumbers rooted in the Brownwood community since 1990." },
+                  { icon: MapPin, t: "Locally Trusted", d: "Reliable plumbers rooted in the Brownwood community since 2007." },
                 ].map((c, i) => (
                   <div key={c.t} className={`rounded-2xl border border-border bg-card p-5 shadow-elegant ${i % 2 ? "translate-y-6" : ""}`}>
                     <span className="grid h-10 w-10 place-items-center rounded-lg bg-brand/10 text-brand-deep">
@@ -248,7 +248,7 @@ function Index() {
                 Plumbing Repair in Brownwood, TX
               </h2>
               <p className="mt-5 text-foreground/75 leading-relaxed">
-                When you need <Link to="/residential-plumbing-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">residential plumbing repair</Link>, you want it done right the first time. M. Webb Plumbing Co. handles all types of repairs for homeowners. From <Link to="/piping-and-leaks-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">fixing leaking pipes</Link> and <Link to="/water-heaters-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">water heater issues</Link> to resolving low water pressure and clogged drains, our local plumbing company brings over 35 years of experience to every job.
+                When you need <Link to="/residential-plumbing-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">residential plumbing repair</Link>, you want it done right the first time. M. Webb Plumbing Co. handles all types of repairs for homeowners. From <Link to="/piping-and-leaks-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">fixing leaking pipes</Link> and <Link to="/water-heaters-brownwood-tx" className="font-medium text-brand-deep underline-offset-4 hover:underline">water heater issues</Link> to resolving low water pressure and clogged drains, our local plumbing company brings nearly 20 years of experience to every job.
               </p>
               <p className="mt-4 text-foreground/75 leading-relaxed">
                 We understand that dealing with plumbing issues is stressful. That's why we focus on fast response times, honest assessments, and dependable workmanship to get your plumbing system back to normal.
@@ -350,7 +350,7 @@ function Index() {
             <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
               <div className="inline-flex items-center gap-1 text-cta">
                 {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-5 w-5 fill-current" />)}
-                <span className="ml-2 text-sm font-semibold text-foreground">5.0 Star Local Reputation</span>
+                <span className="ml-2 text-sm font-semibold text-foreground">4.3/5 Local Rating</span>
               </div>
               <span className="text-muted-foreground">•</span>
               <a

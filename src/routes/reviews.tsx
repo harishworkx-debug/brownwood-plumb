@@ -13,7 +13,7 @@ export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
       { title: "Reviews — Brownwood Plumber | M. Webb Plumbing Co." },
-      { name: "description", content: "Read 5-star reviews from M. Webb Plumbing Co. customers across Brownwood, Early, Bangs, Lake Brownwood and Zephyr, TX." },
+      { name: "description", content: "Read verified customer reviews from M. Webb Plumbing Co. customers across Brownwood, Early, Bangs, Lake Brownwood and Zephyr, TX." },
       { property: "og:title", content: "M. Webb Plumbing Co. Reviews — Brownwood, TX" },
       { property: "og:description", content: "What Brown County customers are saying about M. Webb Plumbing Co." },
       { property: "og:url", content: `${BASE_URL}/reviews` },
@@ -39,7 +39,7 @@ function Page() {
           <Reveal delay={160}>
             <div className="mt-5 inline-flex items-center gap-1 text-cta">
               {Array.from({ length: 5 }).map((_, i) => <Star key={i} className="h-6 w-6 fill-current" />)}
-              <span className="ml-3 text-base font-semibold text-white">5.0 average from local customers</span>
+              <span className="ml-3 text-base font-semibold text-white">4.3/5 average from verified local reviews</span>
             </div>
           </Reveal>
         </div>
