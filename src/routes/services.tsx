@@ -62,7 +62,7 @@ function ServicesPage() {
                 </div>
                 <div className="mt-6 border-t border-border/50 pt-4">
                   <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-deep">
-                    Learn more about {s.title} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                    Explore {s.title} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
                   </span>
                 </div>
               </Link>

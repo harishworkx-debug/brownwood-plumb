@@ -186,7 +186,7 @@ function Index() {
                   <h3 className="mt-5 font-display text-lg font-bold">{s.title}</h3>
                   <p className="mt-2 text-sm text-foreground/70">{s.blurb}</p>
                   <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-deep">
-                    Learn more <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                    Explore {s.title} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
                   </span>
                 </div>
               </Link>
