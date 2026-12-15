@@ -30,7 +30,7 @@ export const Route = createFileRoute("/piping-and-leaks-brownwood-tx")({
   head: () => ({
     meta: [
       { title: "Leak Detection & Pipe Repair in Brownwood, TX | M. Webb Plumbing" },
-      { name: "description", content: "Pinpoint hidden leaks, repair foundation slab leaks, and replace damaged water pipes in Brownwood, TX. Non-invasive acoustic detection & PEX repiping." },
+      { name: "description", content: "Looking for water leak detection or pipe repair in Brownwood, TX? Learn about leak diagnosis, pipe repairs and plumbing solutions from M. Webb Plumbing Co." },
       { property: "og:title", content: "Leak Detection & Pipe Repair in Brownwood, TX | M. Webb Plumbing" },
       { property: "og:description", content: "Pinpoint hidden leaks, repair foundation slab leaks, and replace damaged water pipes in Brownwood, TX. Non-invasive acoustic detection & PEX repiping." },
       { property: "og:url", content: `${BASE_URL}/piping-and-leaks-brownwood-tx` },

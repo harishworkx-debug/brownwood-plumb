@@ -30,7 +30,7 @@ export const Route = createFileRoute("/drain-and-sewer-brownwood-tx")({
   head: () => ({
     meta: [
       { title: "Drain Cleaning & Sewer Repair in Brownwood, TX | M. Webb Plumbing" },
-      { name: "description", content: "Fast, reliable drain cleaning, hydro jetting, sewer camera inspections, and sewer line repairs in Brownwood, TX. Clear clogs today with M. Webb Plumbing." },
+      { name: "description", content: "Dealing with a clogged drain or sewer problem in Brownwood? Explore drain cleaning, sewer inspections and repair services from M. Webb Plumbing Co." },
       { property: "og:title", content: "Drain Cleaning & Sewer Repair in Brownwood, TX | M. Webb Plumbing" },
       { property: "og:description", content: "Fast, reliable drain cleaning, hydro jetting, sewer camera inspections, and sewer line repairs in Brownwood, TX. Clear clogs today with M. Webb Plumbing." },
       { property: "og:url", content: `${BASE_URL}/drain-and-sewer-brownwood-tx` },

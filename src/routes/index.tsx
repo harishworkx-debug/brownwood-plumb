@@ -13,10 +13,10 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { name: "description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 2007." },
+      { name: "description", content: "Need plumbing help in Brownwood, TX? Explore residential plumbing, drain cleaning, water heater repair and leak detection from M. Webb Plumbing Co. Contact us for an estimate." },
       { name: "keywords", content: "plumber Brownwood TX, local plumber Brownwood, residential plumbing Brownwood, emergency plumbing Brownwood" },
       { property: "og:title", content: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { property: "og:description", content: "Professional local Brownwood plumbing company offering residential plumbing, water heaters, drain & sewer, and leak repair. Trusted since 2007." },
+      { property: "og:description", content: "Need plumbing help in Brownwood, TX? Explore residential plumbing, drain cleaning, water heater repair and leak detection from M. Webb Plumbing Co. Contact us for an estimate." },
       { property: "og:url", content: "/" },
     ],
     links: [
