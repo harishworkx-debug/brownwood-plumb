@@ -276,5 +276,154 @@ export const blogPosts: BlogPost[] = [
         ]
       }
     ]
+  },
+  {
+    slug: "signs-you-need-sewer-line-repair-brownwood",
+    title: "Signs You Need Sewer Line Repair in Brownwood, TX",
+    excerpt: "Slow drains, gurgling toilets, and soggy yard spots can point to a damaged main sewer line. Learn the warning signs and how sewer camera inspections help.",
+    category: "Drain Cleaning",
+    date: "2026-11-18",
+    lastModified: "2026-12-16",
+    author: "Mike Webb",
+    authorRole: "Owner, M. Webb Plumbing Co.",
+    readTime: "4 min read",
+    serviceLink: "/drain-and-sewer-brownwood-tx",
+    serviceName: "Drain & Sewer Services",
+    targetQuestion: "What are the early warning signs of a damaged sewer line in Brownwood?",
+    content: [
+      {
+        heading: "Why Brownwood Sewer Lines Fail",
+        paragraphs: [
+          "In Brownwood and surrounding Brown County neighborhoods, shifting clay soils and mature tree roots put constant pressure on older cast-iron and clay sewer lines. Small cracks or offset joints allow roots to enter, trapping debris and causing recurring backups.",
+          "Catching sewer line trouble early can mean the difference between a targeted sewer line repair and a full sewer line replacement."
+        ]
+      },
+      {
+        heading: "5 Warning Signs of Main Sewer Line Damage",
+        paragraphs: [
+          "If you notice any of the following symptoms across multiple fixtures in your home, the issue is likely in your main sewer line rather than a single sink trap:"
+        ],
+        bullets: [
+          "Multiple Slow Drains: When tubs, showers, and floor drains back up at the same time.",
+          "Gurgling Toilets: Air trapped in the main line bubbling up through toilet bowls when another fixture drains.",
+          "Sewage Odors: Persistent sewer gas smells near floor drains, cleanouts, or in the yard.",
+          "Lush or Soggy Yard Patches: Unexplained green strips or wet spots over the sewer path during dry West Texas weather.",
+          "Frequent Clogged Drain Repair: Needing repeated snaking every few months."
+        ]
+      },
+      {
+        heading: "How a Sewer Camera Inspection Pinpoints the Problem",
+        paragraphs: [
+          "Instead of guessing or digging up your yard blindly, a high-definition sewer camera inspection lets you see the exact condition inside the pipe—whether it needs hydro jetting, root clearing, spot repair, or sewer line installation."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "frozen-pipe-repair-and-pipe-insulation-brownwood",
+    title: "Frozen Pipe Repair & Pipe Insulation Guide for Brownwood Homes",
+    excerpt: "Central Texas winter freezes can burst exposed copper and PVC pipes overnight. Learn how to protect your plumbing and what to do if a pipe freezes.",
+    category: "Home Plumbing Tips",
+    date: "2026-11-25",
+    lastModified: "2026-12-16",
+    author: "Mike Webb",
+    authorRole: "Owner, M. Webb Plumbing Co.",
+    readTime: "4 min read",
+    serviceLink: "/piping-and-leaks-brownwood-tx",
+    serviceName: "Leak Detection & Pipe Repair",
+    targetQuestion: "How do I prevent frozen pipes and handle a burst pipe in Brownwood, TX?",
+    content: [
+      {
+        heading: "Why Central Texas Freezes Catch Homeowners Off Guard",
+        paragraphs: [
+          "Even though Brownwood enjoys mild winters most of the year, sudden hard freezes hit pier-and-beam crawlspaces, exterior walls, and unheated attics hard. Water expands as it freezes, splitting rigid copper and PVC lines."
+        ]
+      },
+      {
+        heading: "Practical Pipe Insulation Steps Before a Freeze",
+        paragraphs: [
+          "Simple preparation before temperatures drop below freezing can prevent costly frozen pipe repair:"
+        ],
+        bullets: [
+          "Install Foam Pipe Insulation: Wrap exposed supply lines in crawlspaces, garages, and attics.",
+          "Cover Exterior Hose Bibs: Disconnect garden hoses and install insulated faucet covers.",
+          "Open Cabinet Doors: Allow warm indoor air to circulate around sink plumbing on exterior walls.",
+          "Know Your Main Shutoff Valve: Make sure everyone in the home knows where to shut off water in an emergency."
+        ]
+      },
+      {
+        heading: "What to Do If a Pipe Freezes or Bursts",
+        paragraphs: [
+          "Never use an open flame to thaw a frozen pipe. If a pipe splits or leaks as it thaws, shut off your main water valve immediately and call for professional leak detection and burst pipe repair."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "faucet-toilet-and-garbage-disposal-repair-brownwood",
+    title: "Faucet, Toilet & Garbage Disposal Repair: When to Fix vs. Replace",
+    excerpt: "Dripping faucets, running toilets, and jammed garbage disposals waste water and drive up utility bills. Here is how to tell when a repair is enough.",
+    category: "Home Plumbing Tips",
+    date: "2026-12-02",
+    lastModified: "2026-12-16",
+    author: "Mike Webb",
+    authorRole: "Owner, M. Webb Plumbing Co.",
+    readTime: "4 min read",
+    serviceLink: "/kitchen-and-bathroom-brownwood-tx",
+    serviceName: "Kitchen & Bathroom Plumbing",
+    targetQuestion: "Should I repair or replace a leaking faucet, running toilet, or jammed disposal?",
+    content: [
+      {
+        heading: "Stopping Water Waste in Kitchens and Bathrooms",
+        paragraphs: [
+          "A single dripping faucet or constantly running toilet can waste hundreds of gallons of water each month. Addressing small fixture issues early protects cabinets, subfloors, and your water bill."
+        ]
+      },
+      {
+        heading: "Common Fixture Repairs vs. Replacements",
+        paragraphs: [
+          "Here is a practical breakdown for Brownwood homeowners:"
+        ],
+        bullets: [
+          "Faucet Repair: Worn cartridges, O-rings, and supply lines can usually be repaired quickly; corroded valve bodies warrant a new faucet.",
+          "Toilet Repair: Faulty flappers, fill valves, and wax rings are straightforward repairs; cracked porcelain tanks or bowls require replacement.",
+          "Garbage Disposal Repair: Jammed impellers or tripped reset buttons can often be cleared, while leaking bottom seals or burned-out motors need unit replacement."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "when-to-call-24-hour-emergency-plumber-brownwood",
+    title: "When Should You Call a 24-Hour Emergency Plumber in Brownwood?",
+    excerpt: "Not every drip needs midnight dispatch, but active leaks, sewage backups, and burst pipes cannot wait. Know when to call a 24-hour plumber.",
+    category: "Emergency Plumbing",
+    date: "2026-12-09",
+    lastModified: "2026-12-16",
+    author: "Mike Webb",
+    authorRole: "Owner, M. Webb Plumbing Co.",
+    readTime: "3 min read",
+    serviceLink: "/emergency-plumbing-brownwood-tx",
+    serviceName: "24/7 Emergency Plumbing",
+    targetQuestion: "What plumbing problems require an immediate 24-hour emergency plumber?",
+    content: [
+      {
+        heading: "Situations That Require Immediate Emergency Dispatch",
+        paragraphs: [
+          "When water or sewage is actively damaging your home, waiting until morning can turn a manageable repair into major drywall, flooring, and foundation damage."
+        ],
+        bullets: [
+          "Burst Pipes or Active Ceiling/Wall Leaks: Shut off the main water valve and call immediately.",
+          "Main Sewer Line Backups: Raw sewage backing up into showers or toilets is a health hazard.",
+          "Ruptured Water Heater: Flooding around the tank requires immediate shutoff and drain-down.",
+          "Suspected Gas Leaks: Evacuate first, contact your gas utility/911, then call a licensed plumber."
+        ]
+      },
+      {
+        heading: "First Steps While Waiting for Your Plumber",
+        paragraphs: [
+          "Locate your main water shutoff valve, turn off power to any affected electrical areas if water is near outlets, and clear the area around the leak so our technician can begin repairs as soon as we arrive."
+        ]
+      }
+    ]
   }
 ];
