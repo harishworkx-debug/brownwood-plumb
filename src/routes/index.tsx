@@ -433,7 +433,7 @@ function Index() {
       <CTABanner title="Contact M. Webb Plumbing Co." subtitle="Call now or request an estimate online to get your plumbing issues resolved by local experts." />
       <div className="h-24" />
 
-      <JsonLd data={faqSchema(faqs)} />
+      <JsonLd data={faqSchema(faqs.map((f) => ({ q: f.question, a: f.answer })))} />
       <JsonLd data={reviewSchema(testimonials)} />
     </>
   );
