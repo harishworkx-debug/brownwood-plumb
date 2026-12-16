@@ -10,7 +10,9 @@ export default defineConfig({
   nitro: false,
   vite: {
     ssr: {
-      noExternal: true,
+      // Only bundle all SSR dependencies during production build (for Cloudflare Workers);
+      // in dev mode, Vite's ESM ModuleRunner fails on CJS modules if noExternal is true.
+      noExternal: process.argv.includes("build") ? true : undefined,
     },
   },
 });
