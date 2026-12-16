@@ -12,11 +12,11 @@ import { faqSchema, reviewSchema } from "@/lib/seo";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { name: "description", content: "Need plumbing help in Brownwood, TX? Explore residential plumbing, drain cleaning, water heater repair and leak detection from M. Webb Plumbing Co. Contact us for an estimate." },
-      { name: "keywords", content: "plumber Brownwood TX, local plumber Brownwood, residential plumbing Brownwood, emergency plumbing Brownwood" },
-      { property: "og:title", content: "Plumber in Brownwood, TX | M. Webb Plumbing Co." },
-      { property: "og:description", content: "Need plumbing help in Brownwood, TX? Explore residential plumbing, drain cleaning, water heater repair and leak detection from M. Webb Plumbing Co. Contact us for an estimate." },
+      { title: "M Webb Plumbing Co | Plumber in Brownwood, TX" },
+      { name: "description", content: "Looking for a reliable plumber in Brownwood, TX? Contact M Webb Plumbing Co for professional plumbing services, repairs and installations. Call (325) 225-2527." },
+      { name: "keywords", content: "plumber Brownwood TX, local plumber Brownwood, residential plumbing Brownwood, emergency plumbing Brownwood, plumbing company in Brownwood" },
+      { property: "og:title", content: "M Webb Plumbing Co | Plumber in Brownwood, TX" },
+      { property: "og:description", content: "Looking for a reliable plumber in Brownwood, TX? Contact M Webb Plumbing Co for professional plumbing services, repairs and installations. Call (325) 225-2527." },
       { property: "og:url", content: "/" },
     ],
     links: [
