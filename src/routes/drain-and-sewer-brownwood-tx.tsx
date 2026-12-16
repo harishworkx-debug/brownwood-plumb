@@ -88,6 +88,13 @@ function Page() {
               When a sewer pipe has collapsed, deteriorated from age, or suffered catastrophic root invasion, we handle the entire repair: underground utility line locating, cleanout installation for easier future maintenance, trench excavation, SDR-35 / Schedule 40 PVC pipe installation, city inspection approvals, and soil backfilling.
             </p>
 
+            <h3 className="mt-6 font-display text-xl font-bold text-foreground">
+              What Affects Drain & Sewer Service Cost in Brownwood?
+            </h3>
+            <p className="mt-2 text-sm text-foreground/80 leading-relaxed">
+              Every clogged drain repair or sewer line replacement is priced upfront after diagnosis. Key factors include blockage depth, pipe material (cast iron, clay, or PVC), whether hydro jetting or a sewer camera inspection is needed, and excavation depth for damaged underground lines.
+            </p>
+
             <h3 className="mt-8 font-display text-xl font-bold text-foreground">
               Frequently Asked Questions About Drain & Sewer Services
             </h3>

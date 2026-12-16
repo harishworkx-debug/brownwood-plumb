@@ -102,6 +102,13 @@ function Page() {
               Central Texas freezes can rapidly split exterior copper and PVC lines. We provide emergency burst pipe repairs, install frost-proof anti-siphon sillcocks (hose bibs), and insulate exposed crawlspace and attic piping.
             </p>
 
+            <h3 className="mt-6 font-display text-xl font-bold text-foreground">
+              What Affects Leak Detection & Pipe Repair Cost?
+            </h3>
+            <p className="mt-2 text-sm text-foreground/80 leading-relaxed">
+              Before any water leak repair or slab leak repair begins, we provide a clear upfront estimate. Cost depends on leak location (accessible wall/crawlspace vs. under concrete slab), pipe material (copper, galvanized, or PEX), and whether spot repair or partial repiping is the safest long-term fix.
+            </p>
+
             <h3 className="mt-8 font-display text-xl font-bold text-foreground">
               Frequently Asked Questions About Leak Detection & Repiping
             </h3>
