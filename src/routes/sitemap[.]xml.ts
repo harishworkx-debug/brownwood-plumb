@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { services, serviceAreas, business } from "@/data/business";
 import { blogPosts } from "@/data/blogPosts";
+import { locationGroups } from "@/data/directoryLocations";
 
 const BASE_URL = `https://${business.website}`;
 
@@ -19,6 +20,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/faq", lastmod: "2025-01-15" },
           { path: "/financing", lastmod: "2025-01-12" },
           { path: "/blog", lastmod: "2025-01-15" },
+          { path: "/locations", lastmod: "2026-12-17" },
           { path: "/privacy-policy", lastmod: "2025-01-01" },
           { path: "/terms-of-service", lastmod: "2025-01-01" },
         ];
@@ -38,7 +40,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           lastmod: p.lastModified,
         }));
 
-        const allPages = [...staticPages, ...servicePages, ...areaPages, ...blogArticlePages];
+        const locationGroupPages = locationGroups.map((g) => ({
+          path: `/locations/${g.slug}`,
+          lastmod: "2026-12-17",
+        }));
+
+        const allPages = [...staticPages, ...servicePages, ...areaPages, ...locationGroupPages, ...blogArticlePages];
 
         const urls = allPages
           .map((p) => `  <url>\n    <loc>${BASE_URL}${p.path}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n  </url>`)
