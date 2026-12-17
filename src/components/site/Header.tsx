@@ -9,6 +9,7 @@ const nav = [
   { to: "/services", label: "Services" },
   { to: "/emergency-plumbing-brownwood-tx", label: "Emergency" },
   { to: "/service-areas", label: "Areas" },
+  { to: "/locations", label: "Locations" },
   { to: "/about", label: "About" },
   { to: "/reviews", label: "Reviews" },
   { to: "/blog", label: "Blog" },
