@@ -43,6 +43,8 @@ import { Route as WaterHeatersBrownwoodTxRouteImport } from './routes/water-heat
 import { Route as WaterSoftenerBrownwoodTxRouteImport } from './routes/water-softener-brownwood-tx'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as LocationsIndexRouteImport } from './routes/locations.index'
+import { Route as LocationsGroupRouteImport } from './routes/locations.$group'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -222,6 +224,16 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LocationsIndexRoute = LocationsIndexRouteImport.update({
+  id: '/locations/',
+  path: '/locations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsGroupRoute = LocationsGroupRouteImport.update({
+  id: '/locations/$group',
+  path: '/locations/$group',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -257,7 +269,9 @@ export interface FileRoutesByFullPath {
   '/water-heaters-brownwood-tx': typeof WaterHeatersBrownwoodTxRoute
   '/water-softener-brownwood-tx': typeof WaterSoftenerBrownwoodTxRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/$group': typeof LocationsGroupRoute
   '/blog/': typeof BlogIndexRoute
+  '/locations/': typeof LocationsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -293,7 +307,9 @@ export interface FileRoutesByTo {
   '/water-heaters-brownwood-tx': typeof WaterHeatersBrownwoodTxRoute
   '/water-softener-brownwood-tx': typeof WaterSoftenerBrownwoodTxRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/$group': typeof LocationsGroupRoute
   '/blog': typeof BlogIndexRoute
+  '/locations': typeof LocationsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -330,7 +346,9 @@ export interface FileRoutesById {
   '/water-heaters-brownwood-tx': typeof WaterHeatersBrownwoodTxRoute
   '/water-softener-brownwood-tx': typeof WaterSoftenerBrownwoodTxRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/locations/$group': typeof LocationsGroupRoute
   '/blog/': typeof BlogIndexRoute
+  '/locations/': typeof LocationsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -368,7 +386,9 @@ export interface FileRouteTypes {
     | '/water-heaters-brownwood-tx'
     | '/water-softener-brownwood-tx'
     | '/blog/$slug'
+    | '/locations/$group'
     | '/blog/'
+    | '/locations/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -404,7 +424,9 @@ export interface FileRouteTypes {
     | '/water-heaters-brownwood-tx'
     | '/water-softener-brownwood-tx'
     | '/blog/$slug'
+    | '/locations/$group'
     | '/blog'
+    | '/locations'
   id:
     | '__root__'
     | '/'
@@ -440,7 +462,9 @@ export interface FileRouteTypes {
     | '/water-heaters-brownwood-tx'
     | '/water-softener-brownwood-tx'
     | '/blog/$slug'
+    | '/locations/$group'
     | '/blog/'
+    | '/locations/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -477,7 +501,9 @@ export interface RootRouteChildren {
   WaterHeatersBrownwoodTxRoute: typeof WaterHeatersBrownwoodTxRoute
   WaterSoftenerBrownwoodTxRoute: typeof WaterSoftenerBrownwoodTxRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  LocationsGroupRoute: typeof LocationsGroupRoute
   BlogIndexRoute: typeof BlogIndexRoute
+  LocationsIndexRoute: typeof LocationsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -720,6 +746,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/locations/': {
+      id: '/locations/'
+      path: '/locations'
+      fullPath: '/locations/'
+      preLoaderRoute: typeof LocationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/$group': {
+      id: '/locations/$group'
+      path: '/locations/$group'
+      fullPath: '/locations/$group'
+      preLoaderRoute: typeof LocationsGroupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -757,7 +797,9 @@ const rootRouteChildren: RootRouteChildren = {
   WaterHeatersBrownwoodTxRoute: WaterHeatersBrownwoodTxRoute,
   WaterSoftenerBrownwoodTxRoute: WaterSoftenerBrownwoodTxRoute,
   BlogSlugRoute: BlogSlugRoute,
+  LocationsGroupRoute: LocationsGroupRoute,
   BlogIndexRoute: BlogIndexRoute,
+  LocationsIndexRoute: LocationsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
